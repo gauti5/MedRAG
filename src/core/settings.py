@@ -33,7 +33,7 @@ class AppSettings:
             active_project=os.getenv("ACTIVE_PROJECT", "medrag"),
             qdrant_host=os.getenv("QDRANT_HOST", "localhost"),
             qdrant_port=int(os.getenv("QDRANT_PORT", "6333")),
-            openai_model=os.getenv("OPENAI_MODEL", "gpt-4o-mini"),
+            groq_model=os.getenv("GROQ_MODEL", "GROQ_MODEL=openai/gpt-oss-120b"),
             embedding_model=os.getenv("EMBEDDING_MODEL", "BAAI/bge-small-en-v1.5"),
             embedding_output_dimensionality=int(
                 os.getenv("EMBEDDING_OUTPUT_DIMENSIONALITY", "384")
